@@ -1,0 +1,8 @@
+/build/
+*.mp4
+*.mkv
+*.log
+*.exe
+*.zip
+*.dll
+.vs/
