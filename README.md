@@ -2,7 +2,7 @@
 
 一个中文悬浮录屏工具，适用于 64 位 Windows 10 / 11。在 Windows 11 上测试过。视频保存为 H.264 MP4，目标帧率为 30 fps。
 
-**[下载 Windows 版 EXE](https://github.com/wojiaowangyiyi/ScreenRecorder-Windows/releases/latest/download/ScreenRecorder.exe)** · [版本记录与校验值](https://github.com/wojiaowangyiyi/ScreenRecorder-Windows/releases)
+**[下载 Windows 版 EXE](https://github.com/wojiaowangyiyi/ScreenRecorder-Windows/releases/latest/download/ScreenRecorder.exe)** · [版本记录与校验值](https://github.com/wojiaowangyiyi/ScreenRecorder-Windows/releases) · **[下载 macOS 版 ZIP](https://github.com/wojiaowangyiyi/ScreenRecorder-Windows/releases/download/v1.0.0/ScreenRecorder-macOS.zip)**
 
 ## 快速开始
 
